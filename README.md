@@ -39,6 +39,11 @@ My course exercises and small projects.
 - [Task 10](https://xtofuub.github.io/metropolia-webdev/js1/module-4/exercise-10/)
 - [Task 11](https://xtofuub.github.io/metropolia-webdev/js1/module-4/exercise-11/)
 
+**[JS module 5](https://xtofuub.github.io/metropolia-webdev/js1/module-5/)**
+
+- [Exercises 1–4](https://xtofuub.github.io/metropolia-webdev/js1/module-5/ex-1-2-3-4/)
+- [Exercises 5–6](https://xtofuub.github.io/metropolia-webdev/js1/module-5/ex-5-6/)
+
 ## Flask exercises
 
 - [Exercise 1](flask/exercise-1/)
