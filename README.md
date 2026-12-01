@@ -51,3 +51,8 @@ My course exercises and small projects.
 - [Exercise 3](flask/exercise-3/)
 
 These exercises use Flask and can be run locally on Windows. Install Flask with `pip install flask`, then run `python main.py` from the exercise folder.
+
+
+## Flask deployment guide
+
+**[Deploying a Flask application on Render](https://xtofuub.github.io/metropolia-webdev/flask-deployment/)**
