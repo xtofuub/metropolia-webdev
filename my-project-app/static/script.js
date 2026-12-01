@@ -2,7 +2,7 @@ const button = document.querySelector("#hello-button");
 const result = document.querySelector("#result");
 
 button.addEventListener("click", async () => {
-  result.textContent = "Loading...";
+  result.textContent = "Connecting...";
 
   try {
     const response = await fetch("/hello");
@@ -12,7 +12,7 @@ button.addEventListener("click", async () => {
     }
 
     result.textContent = await response.text();
-  } catch {
-    result.textContent = "Could not connect to the Flask route.";
+  } catch (error) {
+    result.textContent = "Connection failed.";
   }
 });
